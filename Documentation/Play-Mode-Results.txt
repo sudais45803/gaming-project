@@ -1,0 +1,49 @@
+[Switchback smoke] 01 The first circuit has two full laps and ordered checkpoints.
+[Switchback smoke] 02 Crossing the line from the grid gives no lap.
+[Switchback smoke] 03 Passing a checkpoint outside its corridor cannot advance it.
+[Switchback smoke] 04 Recovery does not manufacture checkpoint or lap credit.
+[Switchback smoke] 05 The menu changes the difficulty.
+[Switchback smoke] 06 Round 1 loads a full six-car grid.
+[Switchback smoke] 07 All drivers remain active after the countdown.
+[Switchback smoke] 08 Throttle accelerates the physical body.
+[Switchback smoke] 09 Nitro engages and drains its charge.
+[Switchback smoke] 10 The race can be paused.
+[Switchback smoke] 11 A paused race keeps its elapsed time.
+[Switchback smoke] 12 Resume restores game and physics time.
+[Switchback smoke] 13 Recovery returns to the route, charges three seconds and preserves checkpoint credit.
+[Switchback smoke] 14 The camera changes to the bonnet view.
+[Switchback smoke] 15 Hitting a barrier damages the car.
+[Switchback smoke] 16 A repair kit fixes the car and is used up.
+[Switchback smoke] 17 The Animator plays the collected clip.
+[Switchback smoke] 18 A nitro cell charges the boost.
+[Switchback smoke] 19 Oil makes the car lose grip.
+[Switchback smoke] 20 A boost pad launches the car without throttle.
+[Switchback smoke] 21 Rivals overtake, collect items and avoid oil during the race.
+[Switchback smoke] 22 The best clean lap is saved and replayed by the ghost car.
+[Switchback smoke] 23 Round 1 finishes all its laps through the driving pipeline.
+[Switchback smoke] 24 Round 1 records race time, best lap and six unique positions.
+[Switchback race] Redline Canyon: P4, 74.60s, best 32.62s, total 3 points
+[Switchback smoke] 25 Round 2 loads a full six-car grid.
+[Switchback smoke] 26 All drivers remain active after the countdown.
+[Switchback smoke] 27 Rivals overtake, collect items and avoid oil during the race.
+[Switchback smoke] 28 The best clean lap is saved and replayed by the ghost car.
+[Switchback smoke] 29 Round 2 finishes all its laps through the driving pipeline.
+[Switchback smoke] 30 Round 2 records race time, best lap and six unique positions.
+[Switchback race] Dockside Rush: P1, 115.11s, best 37.40s, total 13 points
+[Switchback smoke] 31 Round 3 loads a full six-car grid.
+[Switchback smoke] 32 All drivers remain active after the countdown.
+[Switchback smoke] 33 Rivals overtake, collect items and avoid oil during the race.
+[Switchback smoke] 34 The best clean lap is saved and replayed by the ghost car.
+[Switchback smoke] 35 Round 3 finishes all its laps through the driving pipeline.
+[Switchback smoke] 36 Round 3 records race time, best lap and six unique positions.
+[Switchback race] Northpass Ridge: P1, 133.93s, best 43.26s, total 23 points
+[Switchback smoke] 37 The standings retain points from all three races.
+[Switchback smoke] 38 The live driver earned championship points.
+[Switchback smoke] 39 A new championship resets race and standings state.
+[Switchback smoke] 40 No game errors occurred in the three-race playthrough.
+[Switchback smoke] PASS — 40 assertions.
+[Switchback smoke] 01 Timing out produces DNF and awards the driver no points.
+[Switchback smoke] 02 Retry opens a fresh copy of the same race.
+[Switchback smoke] 03 Retry removes all round points before the new attempt.
+[Switchback smoke] 04 No game errors occurred in the timeout and retry test.
+[Switchback smoke] PASS — 4 timeout and retry assertions.
